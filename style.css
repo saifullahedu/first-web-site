@@ -288,6 +288,60 @@ footer{
     gap: 13px;
 
 }
+.icons {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.icon {
+    width: 50px;
+    height: 42px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.icon:hover{
+    
+}
+
+.youtube {
+    background: white;
+    color: #142432;
+    border-radius: 8px;
+    font-size: 22px;
+}
+
+.instagram {
+    border: 3px solid white;
+    border-radius: 8px;
+    font-size: 35px;
+}
+
+.linkedin {
+    background: white;
+    color: #142432;
+    border-radius: 8px;
+}
+
+.facebook {
+    background: white;
+    color: #142432;
+    border-radius: 10px;
+    font-size: 35px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #aaa;
+}
 .foot-box>p{
     
     font-size: 18px;
