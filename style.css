@@ -1,0 +1,310 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'poppins' , sans-serif;
+
+}
+
+header{
+    width: 100%;
+    background-color: rgb(21, 19, 26);
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 45px;
+    font-size: 20px;
+    cursor: pointer;
+}
+li:hover{
+    color: orange;
+    text-decoration: underline;
+}
+#header-btn{
+    padding: 10px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-weight: 550;
+    cursor: pointer;
+    margin-right: 3vw;
+}
+
+/* End of header section  */
+
+/* start main section */
+/* start heroo section */
+.hero{
+    width: 100%;
+    height: 87vh;
+    background-image: url(./imag/nature.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+   
+    }
+
+.hero-inner{
+    width: 55vw;
+    height: 60vh;
+    padding: 110px;
+    font-family: 'poppins' , sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.hero-inner>h1{
+    font-size: 60px;
+    font-weight: 600;
+}
+
+.hero-inner>button{
+    width: 200px;
+    background-color: rgb(255, 166, 0);
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 13px;
+    border: none;
+    cursor: pointer;
+}
+
+/* end heroo section */
+
+/* start Service section */
+
+.service{
+    width: 100%;
+    height: 80vh;
+
+}
+
+.fir_ser{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+
+   
+}
+
+.fir_ser>h1{
+     font-size: 45px;
+    font-weight: 600;
+}
+
+.fir_ser>p{
+    font-size: 24px;
+}
+
+.sec_ser{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    
+}
+.box{
+    width: 27%;
+    height: 250px;
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid rgb(112, 110, 110);
+    margin: 10px;
+    cursor: pointer;
+}
+.box:hover{
+    box-shadow: 0px 0px 8px rgb(0, 0, 0);
+}
+.box>p{
+    text-align: center;
+    cursor: pointer;
+}
+.box>img{
+    width: 110px;
+    height: 90px;
+    border-radius: 20px;
+}
+
+
+/* End the service section 
+   start the about section  */
+
+.about{
+    width: 100%;
+    height: 340px;
+    background-color: rgb(255, 234, 208);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+
+.ab-img{
+    width: 35%;
+    height: 40vh;
+
+}
+.ab-img>img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    
+}
+.ab-us{
+    width: 35%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.ab-us>h1{
+    font-size: 40px;
+}
+.ab-us>p{
+    font-size: 18px;
+    text-align: justify;
+}
+
+.ab-us>button{
+     width: 200px;
+    background-color: rgb(255, 166, 0);
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 13px;
+    border: none;
+    cursor: pointer;
+    
+}
+
+ /* <!-- End the about section 
+    start the traveler Say --> */
+
+.our-say{
+    width: 100%;
+    height: 64vh;
+
+}
+.our-fir{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.our-fir>h1{
+    font-size: 35px;
+    font-weight: 700;
+}
+.our-fir>p{
+    font-size: 18px;
+    
+}
+
+.our-sec{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.tral-box{
+    width: 30%;
+    height: 35h;
+    margin: 15px;
+    border-radius: 10px;
+    padding: 33px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 15px;
+    border: 2px solid rgb(99, 94, 94);
+    cursor: pointer;
+
+}
+
+.tral-box:hover{
+    box-shadow: 0px 0px 8px black;
+
+}
+.tral-box>p{
+    font-size: 20px;
+}
+
+    /* <!-- End the Travelers 
+        Start the footer  --> */
+
+footer{
+    width: 100%;
+    height: 35vh;
+    color: white;
+    background-color: rgb(14, 14, 41);
+
+}
+.foot-fir{
+    width: 100%;
+    height: 78%;
+    border-bottom: 2px solid white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: baseline;
+    padding: 10px;
+}
+.foot-box{
+    width: 300px;
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+
+}
+.foot-box>p{
+    
+    font-size: 18px;
+}
+
+.foot-box>ul{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5px;
+}
+
+.foot-sec{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  
+}
